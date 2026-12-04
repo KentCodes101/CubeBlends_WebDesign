@@ -16,10 +16,6 @@ CubeBlends is a website project created for a Web Design subject. It presents a 
 - CSS
 - JavaScript
 
-## Run locally
-
-Open `home.html` in a web browser. For a more convenient local preview, open the project folder in Visual Studio Code and run `home.html` with the Live Server extension.
-
 ## Project files
 
 - `home.html` — home page
