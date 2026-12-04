@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CubeBlends | Catalog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Space+Mono:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="menu-page catalog-page">
+    <script src="account.js"></script>
+    <script src="boot-animation.js"></script>
+    <header class="navbar">
+      <a href="home.html" class="brand" aria-label="Go to CubeBlends home page"><img src="images/(SmallLogo)CubeBlends.png" class="brand-logo" alt="CubeBlends" /><span>CubeBlends</span></a>
+      <nav class="pill-nav" aria-label="Main navigation"><ul><li><a href="home.html">Home</a></li><li><a class="active" href="catalog.html">Catalog</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="account.html">Account</a></li></ul></nav>
+      <div class="account-actions"><a href="signin.html" class="btn-signin">Sign In</a></div>
+    </header>
+    <main class="menu-content">
+      <div class="catalog-heading"><p class="eyebrow">CubeBlends collection</p><h1>Find your perfect blend</h1><p class="menu-intro">Start with a category, then explore every design made for it. Or start a custom order!</p><a class="btn-signin menu-order-button custom-order-trigger" href="#">Start a custom order</a><p class="catalog-props-note" role="note">Scene props shown in product photos are not included in the order.</p></div>
+      <section class="category-picker" aria-label="Catalog categories">
+        <div class="category-list" role="list">
+          <button class="category-button" type="button" data-category="figurines" role="listitem"><span>Figurines</span><span class="category-arrow" aria-hidden="true">↗</span></button>
+          <div class="category-group" role="listitem"><button class="category-button category-parent" type="button" aria-expanded="false" aria-controls="utility-subcategories" data-category-parent="utility"><span>Utility</span><span class="category-plus" aria-hidden="true">+</span></button><div class="subcategory-list" id="utility-subcategories" hidden><button type="button" data-category="desk">Desk Organizers</button><button type="button" data-category="kitchen">Kitchen Organizers</button></div></div>
+          <div class="category-group" role="listitem"><button class="category-button category-parent" type="button" aria-expanded="false" aria-controls="accessory-subcategories" data-category-parent="accessory"><span>Accessory</span><span class="category-plus" aria-hidden="true">+</span></button><div class="subcategory-list" id="accessory-subcategories" hidden><button type="button" data-category="keychain">Keychain</button><button type="button" data-category="metal-bracelets">Metal Bracelets</button><button type="button" data-category="metal-earrings">Metal earrings</button><button type="button" data-category="metal-rings">Metal rings</button></div></div>
+        </div>
+      </section>
+      <section class="catalog-results" aria-live="polite" aria-labelledby="selected-category-heading" hidden><div class="selected-category-bar"><button class="back-to-categories" type="button">← <span>All categories</span></button><div><p class="eyebrow">Selected category</p><h2 id="selected-category-heading"></h2></div></div><div class="product-grid"></div></section>
+    </main>
+    <footer class="site-footer">
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="home.html">Home</a>
+        <a class="active" href="catalog.html">Catalog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="account.html">Account</a>
+      </nav>
+      <div class="footer-divider" aria-hidden="true"></div>
+      <p>&copy; 2026 CubeBlends. All rights reserved.</p>
+    </footer>
+    <script src="catalog.js"></script>
+  </body>
+</html>

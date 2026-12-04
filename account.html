@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CubeBlends | Account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Space+Mono:wght@400;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="account-page">
+    <script src="account.js"></script>
+    <script src="boot-animation.js"></script>
+    <header class="navbar">
+      <a href="home.html" class="brand" aria-label="Go to CubeBlends home page"><img src="images/(SmallLogo)CubeBlends.png" class="brand-logo" alt="CubeBlends" /><span>CubeBlends</span></a>
+      <nav class="pill-nav" aria-label="Main navigation"><ul><li><a href="home.html">Home</a></li><li><a href="catalog.html">Catalog</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a class="active" href="account.html">Account</a></li></ul></nav>
+      <div class="account-actions"><a href="signin.html" class="btn-signin">Sign In</a></div>
+    </header>
+
+    <main class="account-shell">
+      <section class="account-heading"><p class="eyebrow">Your CubeBlends space</p><h1>Account</h1><p>Keep your profile details close and follow every custom piece from request to creation.</p></section>
+      <div class="account-grid">
+        <section class="account-card profile-card" aria-labelledby="profile-heading">
+          <div class="account-card-heading"><div><p class="eyebrow">Profile</p><h2 id="profile-heading">Your details</h2></div><img class="account-avatar" alt="Your profile photo" /></div>
+          <form id="profile-form" class="account-form">
+            <label>Username<input name="profileName" maxlength="10" required /></label>
+            <div class="account-readonly-field"><span>Registered email</span><strong name="email"></strong></div>
+            <label>New password <span class="account-label-note">Leave blank to keep your password</span><input name="password" type="password" minlength="4" autocomplete="new-password" /></label>
+            <label>Profile image<input name="profileImage" type="file" accept="image/*" /></label>
+            <div class="account-image-preview"><span>Upload a photo to personalize your account.</span></div>
+            <p class="account-form-message" role="status"></p>
+            <button class="debug-primary-button" type="submit">Save changes</button>
+          </form>
+        </section>
+
+        <section class="account-card orders-card" aria-labelledby="orders-heading">
+          <div class="account-card-heading"><div><p class="eyebrow">Your creations</p><h2 id="orders-heading">Order history</h2></div><span class="order-count" aria-live="polite"></span></div>
+          <div id="order-history" class="order-history" aria-live="polite"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><nav class="footer-nav" aria-label="Footer navigation"><a href="home.html">Home</a><a href="catalog.html">Catalog</a><a href="about.html">About</a><a class="active" href="account.html">Account</a><a href="contact.html">Contact</a></nav><div class="footer-divider" aria-hidden="true"></div><p>&copy; 2026 CubeBlends. All rights reserved.</p></footer>
+    <div class="account-confirm-modal" id="account-save-confirm" hidden>
+      <div class="account-confirm-card" role="dialog" aria-modal="true" aria-labelledby="account-confirm-title">
+        <button class="account-confirm-close" type="button" aria-label="Cancel saving changes">&times;</button>
+        <div class="account-warning-mark" aria-hidden="true"><span>!</span></div>
+        <p class="eyebrow">Profile update</p>
+        <h2 id="account-confirm-title">Save these changes?</h2>
+        <p>Your username, password, or profile image will be updated on this device.</p>
+        <div class="account-confirm-actions"><button class="debug-secondary-button account-cancel-save" type="button">Cancel</button><button class="debug-primary-button account-confirm-save" type="button">Save changes</button></div>
+      </div>
+    </div>
+    <script src="account-page.js"></script>
+  </body>
+</html>
