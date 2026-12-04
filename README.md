@@ -18,6 +18,7 @@ CubeBlends is a website project created for a Web Design subject. It presents a 
 
 ## Project files
 
+- `index.html` — GitHub Pages home page
 - `home.html` — home page
 - `catalog.html` and `catalog.js` — product catalog and category interactions
 - `about.html` — about page
