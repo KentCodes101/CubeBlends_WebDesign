@@ -30,7 +30,3 @@ Open `home.html` in a web browser. For a more convenient local preview, open the
 - `boot-animation.js` — page animation behavior
 - `style.css` — shared site styles
 - `images/` — logos, icons, and product images
-
-## Note
-
-Account and order information is stored in the browser using `localStorage`.
